@@ -5,7 +5,7 @@ a11ytagger is a tool for adding accessibility tags to PDFs, with the ultimate go
 ## UX Team Members
 
 * **[Colin Jamison](https://usabilityengineering.github.io/portfolio-Valinora)** - Hi
-* **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
+* **[Lars Bartels](https://usabilityengineering.github.io/portfolio-lbartels1/)** - !!!List of Person B's primary contributions!!!
 * **[Ian Stewart](https://usabilityengineering.github.io/portfolio-Ian-J-S/)** - Added personas, scenarios, & executive summary to wiki.
 
 # User-Centered Design Artifacts
