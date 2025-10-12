@@ -6,7 +6,7 @@ This product is being made to fill a gap in software designed to edit pdf's to b
 
 ## Methods
 
-* Personas & Scenario's
+* Personas & Scenarios
 > Each member created a persona who may potentially use our application. Each contained their demographics, motivations, struggles, and a brief bio of each person. Then, each persona was inserted into a scenario form around them. There were no details on how the user could have used the software or other similar metrics, just what their problem was and their reaction to it. 
 
 * Competitive Analysis
@@ -17,11 +17,20 @@ This product is being made to fill a gap in software designed to edit pdf's to b
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+* Personas & Scenarios
+> We were able to find that most of the people who could potentially use this software care about the efficiency of the product. Two of our scenarios and Persona's were often tired of the already monotonous task as well as on a time constraint (both a hard deadline and soft). We were also able to identify that some of the people who need properly accessible documents are also part of the demographic that could be using this app. From these findings we were able to identify that A software that is able to morph its workflow to fit each users wants will be able to create an efficient workflow. We were also able to discover that built in accessibility tools like a screen reader could be beneficial for users who may not be able to easily read the document they're working on. 
+
+* Competitive Analysis
+> From an analysis of possible competitors, we were able to breakdown features similar products have that we find helpful and should apply to our application. This also includes properties that we would like to avoid. We found that a web based product allows for easy to find use. No need to install an app or make sure there's compatibility with your system. We also found that even though many of the tools have an "Automatic changes" option it would be inaccurate and end up taking more time to fix the mistakes. Half of the medium to high quality tools we found were free of charge, something we'd like to follow suit with. 
+
+* Heuristic Evaluation
+> Through the heuristic evaluation of our closest competitor (PAVE) we were able to find where we should improve and separate ourselves as a higher quality product. We found that PAVE lacked the most in the Flexibility and Efficiency of Use and the Aesthetic and Minimalist design categories. The work flow it used wasn't able to be catered to the user, it automatically made changes without the option of choosing whether these changes were made. The design of the website was also inconsistent and not easily learnable. There were several buttons that did not look like buttons and the page was crowded with a lot of options and descriptions. It did however give good user control, at nearly every stage there was an option to go back and cancel a change. The program also did a good job at quickly helping to fix errors. 
 
 ## Conclusions
 
 !!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+
+
 
 ## Caveats
 
