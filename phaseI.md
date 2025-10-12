@@ -28,10 +28,8 @@ This product is being made to fill a gap in software designed to edit pdf's to b
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
-
-
+We discovered that the importance of being able to quickly add alt text and have a large throughput of documents is very precious to our target demographic. Often times many documents need to be completed quickly and not just a singular one. We also discovered that being able to make the workflow of editing documents customizable allows for the user to fine tune their experience. This led to a recommendation on a design which focuses on editing documents quickly. Having a tool for adding alt text to images which is able to display the image automatically without having to find it in the pdf. A suggested screen reader of easily adjustable font size to accommodate those who may not be able to see well. We recommend "next" or arrows at each stage to easily move from one object to another (image to image) as well as the option to download the pdf at any stage of its completion. 
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+The largest caveat in our data is not being able to see users use our product as it does not exist yet. We were able to look at other competitors to draw an initial idea on what our product should contain. When completing the competitive analysis, a few competitors charged for their product. Due to the nature of this class we were not able to fully use the product, only draw conclusions from what was able to be found around the internet. There could have also been influence in the creation of the personas and scenarios as the researchers created such personas. 
