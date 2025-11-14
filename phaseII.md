@@ -1,3 +1,4 @@
+# Phase II - Refining interaction and designing wireframes
 ## Introduction
 The last report left the team with a solid understanding of the users and user interactions that we will most likely encounter when designing this application. We knew what we needed to design around but we were left without a good visual layout of how to accomplish our objectives. 
 The main purpose of the work done this sprint was to refine the User Workflow and design of the wireframe. This led to a digital representation of a potential workflow to design and build off of.
