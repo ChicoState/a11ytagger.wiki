@@ -3,7 +3,7 @@
 The last report left the team with a solid understanding of the users and user interactions that we will most likely encounter when designing this application. We knew what we needed to design around but we were left without a good visual layout of how to accomplish our objectives. 
 The main purpose of the work done this sprint was to refine the User Workflow and design of the wireframe. This led to a digital representation of a potential workflow to design and build off of.
 
-## Methods - Describe research methods you used to discover new insights, which explains the purpose of each 
+## Methods
 
 ### 1. Cognitive Walkthrough
 
@@ -30,7 +30,7 @@ At the end of the demo, the engineers asked the audience the following two quest
 The floor was then opened to allow for the audience to answer the questions, with multiple answers per question solicited in total.
 Responses were recorded by the engineers performing the demo, and posted internally for review.
 
-## Findings - For each method, detail each finding for each method to clarify new discoveries of users' needs
+## Findings
 
 ### 1. Cognitive Walkthrough
 ### 2. Informal Feedback
