@@ -5,8 +5,35 @@ The main purpose of the work done this sprint was to refine the User Workflow an
 
 ## Methods - Describe research methods you used to discover new insights, which explains the purpose of each 
 
+### 1. Cognitive Walkthrough
+
+The cognitive walk through was performed by usability engineering students, external to the project.
+Two students were given the same persona from our list of user personas, and tasked with interacting with the wireframe of our product.
+At each point in the interaction, they were to ask themselves the following two questions sourced from [Spencer (2000)](https://learning.oreilly.com/library/view/user-interface-inspection/9780124103917/xhtml/BIB001.html#FUR85).
+
+1. Will the user know what to do at this step?
+2. If the user does the right thing, will the user know that they did the right thing and is making progress toward the goal?
+
+The two students were to take notes of their answers to these questions, and provide them to us for review.
+
+### 2. Informal Feedback
+
+A class (n=~30) of software engineering students sat in audience of an end of sprint demo performed by the engineers working on this project.
+The demo showcased the current state of the project, with the engineers walking through a standard user flow, from start to finish.
+The engineers showed accessing the application, uploading a PDF, and the general navigation of the web site.
+
+At the end of the demo, the engineers asked the audience the following two questions:
+
+1. If you've used similar products, are there any features that are missing you think would be beneficial to this app?
+2. Do you think there would be a benefit to being able to load/work on multiple PDF's at once?
+
+The floor was then opened to allow for the audience to answer the questions, with multiple answers per question solicited in total.
+Responses were recorded by the engineers performing the demo, and posted internally for review.
 
 ## Findings - For each method, detail each finding for each method to clarify new discoveries of users' needs
+
+### 1. Cognitive Walkthrough
+### 2. Informal Feedback
 
 
 ## Conclusions
