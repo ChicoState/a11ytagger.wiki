@@ -33,7 +33,20 @@ Responses were recorded by the engineers performing the demo, and posted interna
 ## Findings
 
 ### 1. Cognitive Walkthrough
+
+The primary findings from this research was that certain pages necessary for flow were missing.
+Specifically, there was no indication that the software was loading (or doing anything) when the user clicked upload on a PDF.
+Most importantly, there is no design for what the "alt-text" tagging tool would look like, nor how the user would interact with it.
+
+The UX students raised some other minor questions, namely about if certain pages would automatically redirect to a next page or if the user would need to click a button.
+
 ### 2. Informal Feedback
+
+Entirely new avenues of exploration were raised during the informal feedback.
+Previously out of scope, enough suggestions for an OCR feature were raised, bringing it back into consideration. However, this is primarily an engineering concern. The design for the OCR feature will follow a similar structure to the other tools in the application.
+
+A design for showing only the images that need tagging, and some way of keeping track of progress (to know how many images are left to tag) was suggested.
+A modal popup dialog will need to be designed to support this, and the tool component design will need to be altered to support tools that simply open a modal.
 
 
 ## Conclusions
