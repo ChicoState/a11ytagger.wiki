@@ -38,8 +38,9 @@ a11ytagger is a tool for adding accessibility tags to PDFs, with the ultimate go
 # Phase II: Refining interaction and designing wireframes
 
 **Executive Summary**
-
-!!!Put phase II Executive Summary here!!!
+**Improving user workflows** became a primary goal after conducting cognitive walkthroughs. More specifically, it became clear that the application would benefit from better **feedback** on loading or error states. Reviewers also noted that the wireframes have minor inconsistencies in navigation.
+Feedback from a product demonstration revealed a need for **OCR support** in addition to a dedicated mode for **image tagging**. This image tagging mode will enable a list view for users to quickly browse images and add alt-text, with some display of progress remaining. Feedback also highlighted a need for **improved tool layouts**.
+Findings pointed out a general need for a more **streamlined** path for user editing. **Wireframes were updated accordingly, adding both detail to tool designs and additional information pages. Research methods were limited due to a small number of evaluators, a lack of hands-on product testing, and inexperienced UX evaluators. Future testing will include **a hands-on usability test** of a working prototype.
 
 [Full phase II report](phaseII/)
 
