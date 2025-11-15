@@ -7,8 +7,8 @@ The main purpose of the work done this sprint was to refine the User Workflow an
 
 ### 1. Cognitive Walkthrough
 
-The cognitive walk through was performed by usability engineering students, external to the project.
-Two students were given the same persona from our list of user personas, and tasked with interacting with the wireframe of our product.
+The cognitive walkthrough was performed by usability engineering students, external to the project.
+Two students were given the same persona from our list of user personas, and tasked with interacting with the wireframe of our product to complete their persona's scenario.
 At each point in the interaction, they were to ask themselves the following two questions sourced from [Spencer (2000)](https://learning.oreilly.com/library/view/user-interface-inspection/9780124103917/xhtml/BIB001.html#FUR85).
 
 1. Will the user know what to do at this step?
@@ -34,7 +34,7 @@ Responses were recorded by the engineers performing the demo, and posted interna
 
 ### 1. Cognitive Walkthrough
 
-The primary findings from this research was that certain pages necessary for flow were missing.
+The primary findings from this research were that certain pages necessary for flow were missing.
 Specifically, there was no indication that the software was loading (or doing anything) when the user clicked upload on a PDF.
 Most importantly, there is no design for what the "alt-text" tagging tool would look like, nor how the user would interact with it.
 
@@ -55,4 +55,4 @@ From our cognitive walkthroughs and informal feedback we identified a need to cr
 
 ## Caveats
 For this sprint, our main research method was an informal cognitive walkthrough conducted by amateurs. Compared to actual UX experts, these cognitive walkthroughs could be missing crucial aspects. We also didn't have a particularly large set of data. To gather more data, a good solution would be to conduct surveys to discover features users’ unmet needs. Only a few evaluations were conducted, which does not give us much data to work with when evaluating the cognitive walkthroughs.
-Only a few points of informal feedback for our product were given and they were given by student who haven't used the product themselves. They were only able to watch a demonstration. 
+Only a few points of informal feedback for our product were given and they were given by students who haven't used the product themselves. They were only able to watch a demonstration. 
