@@ -4,7 +4,7 @@ a11ytagger is a tool for adding accessibility tags to PDFs, with the ultimate go
 
 ## UX Team Members
 
-* **[Colin Jamison](https://usabilityengineering.github.io/portfolio-Valinora)** - Wireframe, Generation of Personas
+* **[Colin Jamison](https://usabilityengineering.github.io/portfolio-Valinora)** - Wireframe, Generation of Personas, Prototype interactivity, Methodologies of Phase II and III.
 * **[Lars Bartels](https://usabilityengineering.github.io/portfolio-lbartels1/)** - Generation of Personas, Wireframe, Phase 1 draft
 * **[Ian Stewart](https://usabilityengineering.github.io/portfolio-Ian-J-S/)** - Added personas, scenarios, wireframes, & executive summaries to wiki.
 
