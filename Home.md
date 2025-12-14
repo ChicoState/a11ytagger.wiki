@@ -13,7 +13,7 @@ a11ytagger is a tool for adding accessibility tags to PDFs, with the ultimate go
 * [Personas and Scenarios](https://github.com/ChicoState/a11ytagger/wiki/Personas-and-Scenarios)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](wireframes/)
-* [Prototype](#) - Coming Soon
+* [Prototype](https://www.figma.com/design/JCC5ccf53q5ywJuwu9IPEr/Prototype?node-id=0-1&t=qkSfczq8ZqsEA89Z-1) - Figma Prototype
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
