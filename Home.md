@@ -52,8 +52,8 @@ Findings pointed out a general need for a more **streamlined** path for user edi
 - Prototype design **expanded and clarified** user workflow to better communicate the state of the application and task progression.
 - User tests allowed us to **gain insights** into important aspects of the usability of our prototype.
   - Tests were conducted with n=5 participants, moderated by members of our team.
-  - Participants **completed a set of core tasks**: PDF upload, accessibility issue identification, alt text editing, and PDF export.
-  - Think-aloud style tests and follow-up questions were used to collect **qualitative feedback.** Timing of user tasks was used to gather *quantitative data* for efficiency analysis.
+  - Participants were given **a set of core tasks**: PDF upload, accessibility issue identification, alt text editing, and PDF export.
+  - Think-aloud style tests and follow-up questions were used to collect **qualitative feedback.** Timing of user tasks was used to gather **quantitative data** for efficiency analysis.
 - Key findings:
   - Most participants completed all tasks, indicating that the workflow was **understandable and effective.**
   - On average, tasks were completed quickly, which suggests **high efficiency.**
