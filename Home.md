@@ -48,7 +48,22 @@ Findings pointed out a general need for a more **streamlined** path for user edi
 # Phase III: Prototypes and User Testing
 
 **Executive Summary**
-
-!!!Put phase II Executive Summary here!!!
+- This phase focused on **designing and evaluating a Figma prototype** which addressed issues found in the cognitive walkthroughs. After designing the prototype, we **conducted user tests** to determine whether the prototype met basic requirements for satisfaction, efficiency, and effectiveness.
+- Prototype design **expanded and clarified** user workflow to better communicate the state of the application and task progression.
+- User tests allowed us to **gain insights** into important aspects of the usability of our prototype.
+  - Tests were conducted with n=5 participants, moderated by members of our team.
+  - Participants **completed a set of core tasks**: PDF upload, accessibility issue identification, alt text editing, and PDF export.
+  - Think-aloud style tests and follow-up questions were used to collect **qualitative feedback.** Timing of user tasks was used to gather *quantitative data* for efficiency analysis.
+- Key findings:
+  - Most participants completed all tasks, indicating that the workflow was **understandable and effective.**
+  - On average, tasks were completed quickly, which suggests **high efficiency.**
+  - Users without accessibility experience **struggled** with accessibility-related terminology.
+  - Other users found that certain screens were **too cluttered.**
+- Conclusions:
+  - The prototype enables **efficient and effective completion of tasks**, but overly specific terminology can **hinder satisfaction.**
+  - Future improvements should simplify the language to **reduce cognitive load.**
+- Caveats:
+  - User tests were conducted with participants coming from a single university course, which **may not reflect real users**.
+  - Figma prototyping constraints limited realism of the prototype for text input during image tagging.
 
 [Full phase III report](phaseIII/)
