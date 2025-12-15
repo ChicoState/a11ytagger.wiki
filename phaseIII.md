@@ -1,6 +1,7 @@
 # Phase III User Study Report
 
 ## Intro
+The last phase left us with design goals to create a prototype in Figma which solved the key issues found through cognitive walkthroughs. This resulted in a more flushed out workflow with more details added to help the user understand the flow of the program. Once this new prototype was made, we needed to get more information on what users thought was Satisfying, Efficient, and Effective. This main goal of this phase was to create and execute a user study, including test protocols and IRB approvals.  
 
 ## Methods
 
@@ -37,4 +38,8 @@ The full data can be found in this [spreadsheet](https://docs.google.com/spreads
 
 ## Conclusions
 
+Overall the platform provided to the platform were able to easily able to complete each task and recognize that they completed them. Each task was completed Efficiently only taking a few seconds per task. The workflow of the prototype was effective and allowed users to complete each task seamlessly. The largest issue with the prototype was in the terminology. A particular tool, which checks if the pdf is compliant to a set of standards, had terminology specific to accessibility. This led to brief confusion on how to complete the task. Despite this, tasks were completed. 
+
 ## Caveats
+
+The test was only done with students that are enrolled in the CSCI 431W class. This led to participants who may not have used other accessibility software before. There were also limitations in the prototype itself. Tagging images is reliant on inputting text however Figma's prototype framework does not support physically typing into textboxes.
